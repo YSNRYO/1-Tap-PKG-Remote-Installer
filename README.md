@@ -5,4 +5,5 @@ Zero Double Storage Streaming: Your phone runs a local HTTP streaming server sup
 Unified Single & Batch Queue: Select one or multiple .pkg files from your phone and send them with 1-Tap Send. Multi-file queues automatically install sequentially from start to finish without extra taps.
 Live Batch Telemetry: Displays unified batch progress (0% to 100% across all queued files), smoothed transfer speed, active file tracking, consolidated remaining ETA, and Pause / Resume / Stop controls.
 
-![GitHub all releases](https://shields.io)
+![GitHub all releases]([https://shields.io](https://img.shields.io/github/downloads/YSNRYO/1-Tap-PKG-Remote-Installer/total
+))
